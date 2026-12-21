@@ -56,3 +56,5 @@ Minimal, not cluttered. The projects are what stands out, not the chrome.
 - 2026-12-21 — Colour (chosen by Claude, Rickard had no preference): warm neutral #F3F2EE background so renders keep true colour; ink #171614; #EDE4CA as the single accent for hover states. Colour on the page comes from each project's own loop
 - 2026-12-21 — Type: Archivo (400–600) for UI and headings, Newsreader for longer text
 - 2026-12-21 — Mobile: no drum, a plain vertical list of cards
+- 2026-12-21 — Drum loops endlessly (last → first); index clicks take the shortest way round
+- 2026-12-21 — Liquid hover on the active card (WebGL, cursor drags the surface, spring wobbles back). Tuning constants at the top of the liquid block in js/main.js. Needs http(s) to work with real video — test on GitHub Pages or a local server, not by double-clicking index.html

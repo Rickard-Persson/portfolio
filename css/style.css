@@ -306,3 +306,12 @@ button { font: inherit; color: inherit; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition: none !important; animation: none !important; }
 }
+
+/* Liquid hover (WebGL canvas drawn behind the card's labels) */
+.card { position: relative; }
+.card a { position: relative; z-index: 1; }
+.liquid { position: absolute; pointer-events: none; z-index: 0; }
+.card.is-liquid .card-media { background: transparent; box-shadow: none; }
+.card.is-liquid .card-media > video,
+.card.is-liquid .card-media > img,
+.card.is-liquid .card-media > .ph { opacity: 0; }
