@@ -324,3 +324,4 @@ button { font: inherit; color: inherit; }
 .about-text .portrait .ph { position: absolute; inset: 0; padding: 0.6rem; font-size: 0.7rem; text-align: center; color: rgba(23,22,20,.55); }
 .cv li a { text-decoration: none; }
 .cv li a:hover { text-decoration: underline; }
+.links-foot { margin-top: 0.5rem; font-size: 0.8rem; gap: 1rem; }
