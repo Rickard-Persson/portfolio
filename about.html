@@ -5,63 +5,55 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=Newsreader:ital,opsz,wght@0,6..72,300..700;1,6..72,300..700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400..700&family=Newsreader:opsz,wght@6..72,400..500&display=swap" rel="stylesheet">
   <title>About — Rickard Persson</title>
   <link rel="stylesheet" href="css/style.css">
 </head>
-<body>
-  <header class="site-header wrap">
-    <a class="name" href="index.html">Rickard Persson</a>
-    <nav aria-label="Main">
-      <a href="index.html#work">Work</a>
-      <a href="about.html" aria-current="page">About</a>
-      <a href="#contact">Contact</a>
-    </nav>
-  </header>
-
-  <main>
-    <section class="about wrap">
-      <h1 class="display display-xl">About</h1>
-      <div class="portrait"><div class="ph">Portrait, 4:5</div></div>
-      <div class="text">
-        <p>Placeholder: one or two sentences on what you do and what you care about in an image.</p>
-        <p>Placeholder: your path here. Graphic design and web development, a master's in UX, and now 3D and product visualization. Say how those connect rather than listing them.</p>
-        <p>Placeholder: what you're looking for — internship or junior role, where, from when.</p>
-        <div class="cv">
-          <h2>Education</h2>
-          <ul>
-            <li><span>Program, school</span><span>Year–year</span></li>
-            <li><span>MA, UX design, school</span><span>Year–year</span></li>
-            <li><span>BA, Graphic design &amp; web development, school</span><span>Year–year</span></li>
-          </ul>
-          <h2>Experience</h2>
-          <ul>
-            <li><span>Intern, Superstudio — lighting and photo retouch</span><span>Year</span></li>
-            <li><span>Freelance designer</span><span>Year–</span></li>
-          </ul>
-          <h2>Tools</h2>
-          <ul>
-            <li><span>Placeholder: 3D tools</span><span></span></li>
-            <li><span>Figma, Adobe Creative Suite</span><span></span></li>
-          </ul>
+<body class="about">
+  <div class="shell">
+    <div class="side">
+      <div class="side-top"></div>
+      <div class="side-mid">
+        <div class="id">
+          <h1><a href="index.html">Rickard Persson</a></h1>
+          <p>3D &amp; Product Visualization</p>
+        </div>
+        <nav class="nav" aria-label="Main">
+          <a href="index.html">Work</a>
+          <a href="about.html" aria-current="page">About</a>
+          <a href="mailto:hello@example.com">Contact</a>
+        </nav>
+        <div class="about-text">
+          <p>Placeholder: one or two sentences on what you do and what you care about in an image.</p>
+          <p>Placeholder: your path. Graphic design and web development, a master's in UX, now 3D and product visualization. Say how they connect rather than listing them.</p>
+          <p>Placeholder: what you're looking for — internship or junior role, where, from when.</p>
+          <div class="cv">
+            <h2>Education</h2>
+            <ul>
+              <li><span>Program, school</span><span>Year–year</span></li>
+              <li><span>MA, UX design, school</span><span>Year–year</span></li>
+              <li><span>BA, Graphic design &amp; web development, school</span><span>Year–year</span></li>
+            </ul>
+            <h2>Experience</h2>
+            <ul>
+              <li><span>Intern, Superstudio — lighting and photo retouch</span><span>Year</span></li>
+              <li><span>Freelance designer</span><span>Year–</span></li>
+            </ul>
+          </div>
         </div>
       </div>
-    </section>
-  </main>
-
-  <footer class="site-footer" id="contact">
-    <div class="wrap">
-      <p class="display display-l"><a href="mailto:hello@example.com">hello@example.com</a></p>
-      <div class="footer-row">
-        <span>Rickard Persson, <span data-year>2026</span></span>
-        <nav aria-label="Social">
-          <a href="https://www.linkedin.com/">LinkedIn</a>
-          <a href="https://www.instagram.com/">Instagram</a>
-          <a href="https://www.artstation.com/">ArtStation</a>
-        </nav>
-      </div>
     </div>
-  </footer>
-  <script src="js/main.js"></script>
+
+    <aside class="object" aria-label="3D object">
+      <div class="object-inner">
+        <!-- Replace with your own model:
+        <script type="module" src="https://cdn.jsdelivr.net/npm/@google/model-viewer/dist/model-viewer.min.js"></script>
+        <model-viewer src="assets/model.glb" camera-controls auto-rotate style="width:22rem;height:22rem"></model-viewer>
+        -->
+        <div class="ph-object"></div>
+        <p>Your own 3D object, drag to rotate</p>
+      </div>
+    </aside>
+  </div>
 </body>
 </html>

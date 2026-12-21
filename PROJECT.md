@@ -17,44 +17,42 @@ who will spend a minute or two. They should quickly see the quality of the work 
 be able to dig into individual projects.
 
 ### Structure
-1. Home: showreel at the top (cut of several projects), then project grid
-2. Project pages: one per project
-3. About
+1. Home: one screen. Name, role and nav on the left with a project index; projects as looping video cards on a 3D drum on the right
+2. Project pages: one per project (brief, approach, result, images, optional 3D model)
+3. About: text left, Rickard's own 3D object right
 
 ### Projects
 About half a year of work so far — few projects. TODO: list them and the material for each.
 
-### 3D on the web
-Mainly renders and video. Possibly one interactive model as a highlight (not core).
-
 ### References
-- linakarlstrom.com — the simplicity; bold sans + serif for longer text
+- gabrielbeaugonin.com — main reference: simplicity, one screen, video cards on a drum, 3D object on About
+- linakarlstrom.com — simplicity; bold sans + serif for longer text
 - inksaw.com — the "cool" factor
 - lucerra.co — hover effect on project images
-- elizapa.com — okay
-- mathiasadolfsson.dev — okay
+- elizapa.com, mathiasadolfsson.dev — okay
 
 ### Look & feel
-Minimal, not cluttered, but should stand out — probably through the projects themselves.
-Type: fairly bold sans-serif + a serif for longer texts.
-Colour: simple. Main colour beige around #EDE4CA + a few complementary colours.
+Minimal, not cluttered. The projects are what stands out, not the chrome.
 
-### Open questions
-- Is there enough material for a strong showreel yet?
-- Does #EDE4CA as background work next to renders (colour cast on whites)?
-- Light/warm (beige) vs dark/"cool" references — where does the coolness come from?
+## Media per project
+- loop.mp4 — 5:4 (e.g. 1350×1080), 4–8 s seamless loop, no audio, H.264, under 4 MB. Shown on the home carousel
+- hero.mp4 / hero.jpg — 16:9, top of the project page
+- stills — WebP, see assets/README.md
+- About: one .glb model, under 5 MB
 
-## Decision log
-<!-- date — decision — why -->
-- 2026-12-21 — English site, minimal direction, beige base, GitHub Pages first
-- 2026-12-21 — First draft: plain HTML/CSS/JS, no build step — works directly on GitHub Pages, easy to read and edit
-- 2026-12-21 — Type: Archivo (bold, expanded width) for display/UI, Newsreader (serif) for body text — both Google Fonts
-- 2026-12-21 — Colour: page #F2ECDA (lighter step of #EDE4CA, to protect renders' whites), #EDE4CA for surfaces/footer, ink #1E1C17
-- 2026-12-21 — Signature interaction: project tiles play a video preview on hover + a "View project" label follows the cursor
-
-## Structure
-- index.html — intro, showreel, project grid
+## Files
+- index.html — home with the drum carousel
 - projects/sample-project.html — template for a project page (copy it per project)
 - about.html
 - css/style.css, js/main.js
 - assets/ — media, see assets/README.md for export sizes
+
+## Decision log
+<!-- date — decision — why -->
+- 2026-12-21 — English site, minimal direction, GitHub Pages first
+- 2026-12-21 — Plain HTML/CSS/JS, no build step — works directly on GitHub Pages, easy to read and edit
+- 2026-12-21 — Draft 2 replaces draft 1 (grid + showreel). Separate showreel dropped: the carousel is the reel
+- 2026-12-21 — Made the reference our own: the project index on the left follows the drum and works as navigation; About shows Rickard's own 3D object
+- 2026-12-21 — Colour (chosen by Claude, Rickard had no preference): warm neutral #F3F2EE background so renders keep true colour; ink #171614; #EDE4CA as the single accent for hover states. Colour on the page comes from each project's own loop
+- 2026-12-21 — Type: Archivo (400–600) for UI and headings, Newsreader for longer text
+- 2026-12-21 — Mobile: no drum, a plain vertical list of cards
