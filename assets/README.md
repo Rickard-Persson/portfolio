@@ -8,3 +8,5 @@ Export guidelines (keeps the site fast and inside GitHub's limits):
 - Project hero (hero.mp4): 16:9, 1080p, under 15 MB. Also export hero.jpg (first frame).
 - 3D object for About: .glb, under 5 MB.
 - No single file over 100 MB (GitHub limit).
+
+CV: export a PDF to `assets/cv/Rickard-Persson-CV.pdf` (the site links to that exact name).

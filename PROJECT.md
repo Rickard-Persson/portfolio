@@ -58,3 +58,5 @@ Minimal, not cluttered. The projects are what stands out, not the chrome.
 - 2026-12-21 — Mobile: no drum, a plain vertical list of cards
 - 2026-12-21 — Drum loops endlessly (last → first); index clicks take the shortest way round
 - 2026-12-21 — Liquid hover on the active card (WebGL, cursor drags the surface, spring wobbles back). Tuning constants at the top of the liquid block in js/main.js. Needs http(s) to work with real video — test on GitHub Pages or a local server, not by double-clicking index.html
+- 2026-12-21 — Course guide checked against the site: name + tagline on every page, contact/CV never more than one click away, photo of Rickard on About
+- 2026-12-21 — Added CV pill (downloads assets/cv/Rickard-Persson-CV.pdf), Instagram/Sketchfab/LinkedIn links under the nav, contact block + portrait on About

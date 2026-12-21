@@ -315,3 +315,12 @@ button { font: inherit; color: inherit; }
 .card.is-liquid .card-media > video,
 .card.is-liquid .card-media > img,
 .card.is-liquid .card-media > .ph { opacity: 0; }
+
+/* Elsewhere links + portrait */
+.links { list-style: none; display: flex; gap: 1.25rem; margin: 1.25rem 0 0; padding: 0; font-size: 0.9rem; }
+.links a { color: var(--muted); text-decoration: none; transition: color 0.2s ease; }
+.links a:hover { color: var(--ink); text-decoration: underline; text-underline-offset: 4px; }
+.about-text .portrait { width: 9rem; aspect-ratio: 4 / 5; border-radius: 12px; overflow: hidden; margin-bottom: 1.5rem; position: relative; }
+.about-text .portrait .ph { position: absolute; inset: 0; padding: 0.6rem; font-size: 0.7rem; text-align: center; color: rgba(23,22,20,.55); }
+.cv li a { text-decoration: none; }
+.cv li a:hover { text-decoration: underline; }
